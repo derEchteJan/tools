@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="">
+  <head>
+    <meta charset="utf-8">
+    <title></title>
+<style>
+/* Color Scheme */
+@media (prefers-color-scheme: light) {
+    /* Light mode color pallete */
+    :root {
+        --surface1:     #eeeeee;
+        --surface2:     #dddddd;
+        --surface3:     #cccccc;
+        --text1:        #404040;
+        --text2:        #606060;
+        --text3:        #808080;
+        --accent1:      #3399ff;
+    }
+}
+@media (prefers-color-scheme: dark) {
+    /* Dark mode color pallete */
+    :root {
+        --surface1:     #22222A;
+        --surface2:     #44444E;
+        --surface3:     #666670;
+        --text1:        #dddddd;
+        --text2:        #bbbbbb;
+        --text3:        #999999;
+        --accent1:      #cc3399;
+    }
+}
+body
+{
+  font-size: 30px;
+  color: var(--text1);
+  background-color: var(--surface1);
+}
+div#main
+{
+  width: 100%;
+  max-width: 400pt;
+  display: block;
+  margin: auto;
+}
+button.link-button,
+input.link-button
+{
+  background-color: var(--surface3);
+  color: var(--text1);
+  border-radius: 8pt;
+  border: 0px;
+  font-size: 1em;
+  text-align: left;
+  padding: 8pt;
+  width: 100%;
+  margin: 0;
+}
+img.link-button-img
+{
+  height: 30pt;
+  margin-right: 8pt;
+}
+
+/* Responsiveness */
+@media only screen and ((orientation: portrait) or (max-width: 1230px))
+{
+  /* landscape or too small in width for sidebar */
+}
+
+@media (pointer:none) or (pointer:coarse)
+{
+  /* Mobile */
+
+}
+</style>
+  </head>
+  <body>
+    <div id="main">
+    <h3>Page Index</h3>
+    <a href="https://tunnel.fvsion.de/"><button type="button" class="link-button"><img src="pangolin.svg" class="link-button-img">Pangolin (tunnel.fvsion.de)</button></a>
+    <hr>
+    <a href="https://web.fvsion.de/"><button type="button" class="link-button"><img src="favicon.png" class="link-button-img">Homepage (web.fvsion.de)</button></a>
+    <hr>
+    <a href="https://rezepte.fvsion.de/"><button type="button" class="link-button"><img src="rezepte.png" class="link-button-img">Rezepte (rezepte.fvsion.de)</button></a>
+    <hr>
+    <a href="https://cloud.fvsion.de/"><button type="button" class="link-button"><img src="opencloud.png" class="link-button-img">OpenCloud (cloud.fvsion.de)</button></a>
+    <hr>
+    <a href="https://drive.google.com/drive/folders/0B9vbHdnPzcJebEtOai1OM3pLTjA"><button type="button" class="link-button"><img src="drive.svg" class="link-button-img">Google Drive Shared</button></a>
+    <hr>
+    <a href="/generator-v2.html"><button type="button" class="link-button"><img src="generator.svg" class="link-button-img">Generator v2</button></a>
+    </div>
+  </body>
+</html>
