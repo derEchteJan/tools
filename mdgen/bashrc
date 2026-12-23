@@ -23,8 +23,8 @@ ls -algh --color ./build/generator'
 echo ' - build:             compiles generator binary'
 
 # test generator binary
-alias  test-gen='document_root="$(pwd)/html" ./build/generator file=html/pages/format.md'
-alias test-genr='document_root="$(pwd)/html" ./build/generator dir=pages'
+alias  test-gen='document_root="$(pwd)/html" ./build/generator file=html/pages/format.md theme=$THEME'
+alias test-genr='document_root="$(pwd)/html" ./build/generator dir=pages theme=$THEME'
 echo ' - test-gen:          runs generator locally on a single file (format.md)'
 echo ' - test-genr:         runs generator locally recursive on ./html/pages'
 

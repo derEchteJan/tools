@@ -23,7 +23,7 @@ function OnLoad()
 
    Utils.Fetch('/.actions/has.php?', { onReceived: OnHasPhpReceived })
 
-   Utils.Toast("main.js initialized");
+   //Utils.Toast("main.js initialized");
 }
 
 function OnEditPressed()

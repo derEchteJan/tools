@@ -18,6 +18,9 @@ run               # creates and runs container
 
 **TODOs:**
 
+*Features:*
+
+ - Tab-Bar element (contains other elements)
  - rework scripts as modules, create a common module for util functions
    - On back-navigation read specific url parameter to present Toast on arrival + provide functions to set that same parameter
    - could also be a cookie
@@ -38,3 +41,7 @@ run               # creates and runs container
  - split search string by space
  - syntax for markdown elements to override css class selector
  - git gud
+
+ *Bugs*
+
+  - table cell doesnt display text when its a single character

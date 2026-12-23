@@ -30,8 +30,8 @@ Some [Hyperlink without url]() (empty hyperlink) in text
 Some ![Image](https://upload.wikimedia.org/wikipedia/commons/8/8f/Example_image.svg) in text
 Some ![](https://upload.wikimedia.org/wikipedia/commons/8/8f/Example_image.svg) (empty hyperlink) in text
 Some ![Image without url]() (empty hyperlink) in text
-Image with relative link ![Alternate Text](firefox.png)
-Image with absolute link ![Alternate Text](/firefox.png)
+Image with relative link ![Alternate Text](firefox.svg)
+Image with absolute link ![Alternate Text](/firefox.svg)
 ![]()
 
 ** schmarn

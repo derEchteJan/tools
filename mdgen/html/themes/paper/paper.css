@@ -1,0 +1,21 @@
+body
+{
+   font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+div.content-div
+{
+   background-image: url("/themes/paper/icons/paper-lines.png");
+   background-repeat: repeat;
+}
+
+/* Code Blocks */
+div.code {
+   /* squiggly border image example */
+   border-image: url("/themes/paper/icons/border-2.png");
+   border-image-repeat: repeat;
+   border-image-slice: 12;
+   border-image-outset: 11px;
+   border-image-width: 12px;
+   background: #dddddd;
+}
